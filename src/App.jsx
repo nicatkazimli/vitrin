@@ -26,6 +26,14 @@ const demos = [
     liveLink: "https://jewellery-gamma-three.vercel.app/",
     desc: "Zərif və premium zərgərlik vitrini üçün dizayn.",
   },
+   {
+    title: "Tattoo Artist Portfolio",
+    image: "https://www.tattoolife.com/wp-content/uploads/2024/05/Tattoo-Artist-Jae-Park-@park_tattooer-12.jpg",
+    liveLink: "https://tattooartist-six.vercel.app/",
+    desc: "Tatto Artist portfolio website",
+  }
+
+  
 ];
 
 const App = () => {
