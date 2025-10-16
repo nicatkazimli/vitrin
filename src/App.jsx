@@ -31,6 +31,12 @@ const demos = [
     image: "https://www.tattoolife.com/wp-content/uploads/2024/05/Tattoo-Artist-Jae-Park-@park_tattooer-12.jpg",
     liveLink: "https://tattooartist-six.vercel.app/",
     desc: "Tatto Artist portfolio website",
+  },
+   {
+    title: "Ressam Artist Portfolio",
+    image: "https://i5.walmartimages.com/seo/Sensual-Woman-Female-Profile-Portrait-Soft-Pastel-Colour-Modern-Watercolour-Painting-Artwork-Framed-Wall-Art-Print-A4_09406027-5114-4696-ad43-88a8cb8acc78.031093519b171a68a2a97433df5d6e10.jpeg",
+    liveLink: "https://ressamartist.vercel.app/",
+    desc: "Ressam Artist portfolio website",
   }
 
   
